@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T11:00:00Z",
+  "generated": "2026-12-01T13:00:00Z",
   "overall": {
-    "done": 41,
-    "total": 55,
-    "percent": 75
+    "done": 37,
+    "total": 52,
+    "percent": 71
   },
   "waves": [
     {
@@ -23,11 +23,11 @@
     {
       "id": "W2",
       "name": "The new agent phone",
-      "done": 1,
-      "total": 2,
-      "percent": 50,
+      "done": 0,
+      "total": 1,
+      "percent": 0,
       "pieces": {
-        "finished": 1,
+        "finished": 0,
         "building": 0,
         "review": 0,
         "queued": 1
@@ -36,11 +36,11 @@
     {
       "id": "W3",
       "name": "Phone system modernised",
-      "done": 2,
-      "total": 2,
+      "done": 1,
+      "total": 1,
       "percent": 100,
       "pieces": {
-        "finished": 2,
+        "finished": 1,
         "building": 0,
         "review": 0,
         "queued": 0
@@ -75,11 +75,11 @@
     {
       "id": "W6",
       "name": "Agent screen on the new Core",
-      "done": 5,
-      "total": 7,
-      "percent": 71,
+      "done": 3,
+      "total": 5,
+      "percent": 60,
       "pieces": {
-        "finished": 5,
+        "finished": 3,
         "building": 0,
         "review": 0,
         "queued": 2
@@ -141,13 +141,13 @@
       "id": "D",
       "name": "Decisions to make",
       "done": 5,
-      "total": 8,
-      "percent": 63,
+      "total": 9,
+      "percent": 56,
       "pieces": {
         "finished": 5,
         "building": 0,
         "review": 2,
-        "queued": 1
+        "queued": 2
       }
     }
   ],
@@ -155,22 +155,22 @@
     {
       "id": "core",
       "name": "Core (the new engine)",
-      "done": 15,
-      "total": 19,
-      "percent": 79
+      "done": 13,
+      "total": 17,
+      "percent": 76
     },
     {
       "id": "phone",
       "name": "Agent phone",
-      "done": 1,
-      "total": 2,
-      "percent": 50
+      "done": 0,
+      "total": 1,
+      "percent": 0
     },
     {
       "id": "telephony",
       "name": "Phone system (Asterisk)",
-      "done": 5,
-      "total": 5,
+      "done": 4,
+      "total": 4,
       "percent": 100
     },
     {
@@ -198,7 +198,7 @@
   "counts": {
     "building": 1,
     "review": 4,
-    "finished_7d": 41
+    "finished_7d": 37
   },
   "events": [
     {
@@ -232,36 +232,8 @@
     {
       "at": "2026-12-01T11:00:00Z",
       "kind": "finished",
-      "area": "core",
-      "text": "Core: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-12-01T11:00:00Z",
-      "kind": "finished",
-      "area": "core",
-      "text": "Core: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-12-01T11:00:00Z",
-      "kind": "finished",
       "area": "telephony",
       "text": "Phone system: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-12-01T11:00:00Z",
-      "kind": "finished",
-      "area": "telephony",
-      "text": "Phone system: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-12-01T11:00:00Z",
-      "kind": "finished",
-      "area": "phone",
-      "text": "Phone: a piece of work finished",
       "highlight": false
     },
     {
@@ -312,6 +284,13 @@
       "area": "telephony",
       "text": "When a call is transferred, the agent receiving it is now told by the new system, and the evidence is kept for the comparison tool.",
       "highlight": true
+    },
+    {
+      "at": "2026-11-26T12:00:00Z",
+      "kind": "started",
+      "area": null,
+      "text": "A piece of work was started",
+      "highlight": false
     },
     {
       "at": "2026-11-26T10:00:00Z",
@@ -398,17 +377,38 @@
       "highlight": false
     },
     {
-      "at": "2026-11-25T15:00:00Z",
+      "at": "2026-11-25T12:00:00Z",
+      "kind": "finished",
+      "area": "core",
+      "text": "Core: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-11-25T12:00:00Z",
+      "kind": "finished",
+      "area": "platform",
+      "text": "Platform: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-11-25T11:00:00Z",
       "kind": "started",
       "area": "core",
       "text": "Core: a piece of work was started",
       "highlight": false
     },
     {
-      "at": "2026-11-25T15:00:00Z",
-      "kind": "started",
-      "area": "core",
-      "text": "Core: a piece of work was started",
+      "at": "2026-11-25T10:00:00Z",
+      "kind": "finished",
+      "area": "data",
+      "text": "A first design for the Core's data model is drafted, built from day one to serve many companies side by side.",
+      "highlight": true
+    },
+    {
+      "at": "2026-11-25T10:00:00Z",
+      "kind": "finished",
+      "area": null,
+      "text": "A piece of work finished",
       "highlight": false
     }
   ]
