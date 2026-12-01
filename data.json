@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T13:00:00Z",
+  "generated": "2026-12-01T14:00:00Z",
   "overall": {
-    "done": 37,
+    "done": 39,
     "total": 52,
-    "percent": 71
+    "percent": 75
   },
   "waves": [
     {
@@ -75,14 +75,14 @@
     {
       "id": "W6",
       "name": "Agent screen on the new Core",
-      "done": 3,
+      "done": 4,
       "total": 5,
-      "percent": 60,
+      "percent": 80,
       "pieces": {
-        "finished": 3,
+        "finished": 4,
         "building": 0,
         "review": 0,
-        "queued": 2
+        "queued": 1
       }
     },
     {
@@ -114,12 +114,12 @@
     {
       "id": "W9",
       "name": "Admin and reports on the new Core",
-      "done": 2,
+      "done": 3,
       "total": 4,
-      "percent": 50,
+      "percent": 75,
       "pieces": {
-        "finished": 2,
-        "building": 1,
+        "finished": 3,
+        "building": 0,
         "review": 0,
         "queued": 1
       }
@@ -155,9 +155,9 @@
     {
       "id": "core",
       "name": "Core (the new engine)",
-      "done": 13,
+      "done": 14,
       "total": 17,
-      "percent": 76
+      "percent": 82
     },
     {
       "id": "phone",
@@ -183,9 +183,9 @@
     {
       "id": "admin",
       "name": "Admin and reports",
-      "done": 2,
+      "done": 3,
       "total": 4,
-      "percent": 50
+      "percent": 75
     },
     {
       "id": "platform",
@@ -196,11 +196,25 @@
     }
   ],
   "counts": {
-    "building": 1,
+    "building": 0,
     "review": 4,
-    "finished_7d": 37
+    "finished_7d": 39
   },
   "events": [
+    {
+      "at": "2026-12-01T14:00:00Z",
+      "kind": "finished",
+      "area": "admin",
+      "text": "Admin and reports: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T14:00:00Z",
+      "kind": "finished",
+      "area": "core",
+      "text": "Core: a piece of work finished",
+      "highlight": false
+    },
     {
       "at": "2026-12-01T11:00:00Z",
       "kind": "finished",
@@ -395,20 +409,6 @@
       "kind": "started",
       "area": "core",
       "text": "Core: a piece of work was started",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": "data",
-      "text": "A first design for the Core's data model is drafted, built from day one to serve many companies side by side.",
-      "highlight": true
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": null,
-      "text": "A piece of work finished",
       "highlight": false
     }
   ]
