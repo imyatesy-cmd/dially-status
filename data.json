@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T06:00:00Z",
+  "generated": "2026-12-01T11:00:00Z",
   "overall": {
-    "done": 31,
-    "total": 53,
-    "percent": 58
+    "done": 41,
+    "total": 55,
+    "percent": 75
   },
   "waves": [
     {
@@ -23,71 +23,6 @@
     {
       "id": "W2",
       "name": "The new agent phone",
-      "done": 0,
-      "total": 2,
-      "percent": 0,
-      "pieces": {
-        "finished": 0,
-        "building": 0,
-        "review": 0,
-        "queued": 2
-      }
-    },
-    {
-      "id": "W3",
-      "name": "Phone system modernised",
-      "done": 0,
-      "total": 2,
-      "percent": 0,
-      "pieces": {
-        "finished": 0,
-        "building": 0,
-        "review": 0,
-        "queued": 2
-      }
-    },
-    {
-      "id": "W4",
-      "name": "Phone system on the long-term release",
-      "done": 0,
-      "total": 1,
-      "percent": 0,
-      "pieces": {
-        "finished": 0,
-        "building": 0,
-        "review": 0,
-        "queued": 1
-      }
-    },
-    {
-      "id": "W5",
-      "name": "New Core: first working version",
-      "done": 9,
-      "total": 11,
-      "percent": 82,
-      "pieces": {
-        "finished": 9,
-        "building": 0,
-        "review": 1,
-        "queued": 1
-      }
-    },
-    {
-      "id": "W6",
-      "name": "Agent screen on the new Core",
-      "done": 3,
-      "total": 6,
-      "percent": 50,
-      "pieces": {
-        "finished": 3,
-        "building": 0,
-        "review": 0,
-        "queued": 3
-      }
-    },
-    {
-      "id": "W7",
-      "name": "Call control on the new Core",
       "done": 1,
       "total": 2,
       "percent": 50,
@@ -96,6 +31,71 @@
         "building": 0,
         "review": 0,
         "queued": 1
+      }
+    },
+    {
+      "id": "W3",
+      "name": "Phone system modernised",
+      "done": 2,
+      "total": 2,
+      "percent": 100,
+      "pieces": {
+        "finished": 2,
+        "building": 0,
+        "review": 0,
+        "queued": 0
+      }
+    },
+    {
+      "id": "W4",
+      "name": "Phone system on the long-term release",
+      "done": 1,
+      "total": 1,
+      "percent": 100,
+      "pieces": {
+        "finished": 1,
+        "building": 0,
+        "review": 0,
+        "queued": 0
+      }
+    },
+    {
+      "id": "W5",
+      "name": "New Core: first working version",
+      "done": 10,
+      "total": 11,
+      "percent": 91,
+      "pieces": {
+        "finished": 10,
+        "building": 0,
+        "review": 1,
+        "queued": 0
+      }
+    },
+    {
+      "id": "W6",
+      "name": "Agent screen on the new Core",
+      "done": 5,
+      "total": 7,
+      "percent": 71,
+      "pieces": {
+        "finished": 5,
+        "building": 0,
+        "review": 0,
+        "queued": 2
+      }
+    },
+    {
+      "id": "W7",
+      "name": "Call control on the new Core",
+      "done": 2,
+      "total": 2,
+      "percent": 100,
+      "pieces": {
+        "finished": 2,
+        "building": 0,
+        "review": 0,
+        "queued": 0
       }
     },
     {
@@ -114,13 +114,13 @@
     {
       "id": "W9",
       "name": "Admin and reports on the new Core",
-      "done": 1,
-      "total": 3,
-      "percent": 33,
+      "done": 2,
+      "total": 4,
+      "percent": 50,
       "pieces": {
-        "finished": 1,
-        "building": 0,
-        "review": 1,
+        "finished": 2,
+        "building": 1,
+        "review": 0,
         "queued": 1
       }
     },
@@ -140,14 +140,14 @@
     {
       "id": "D",
       "name": "Decisions to make",
-      "done": 4,
+      "done": 5,
       "total": 8,
-      "percent": 50,
+      "percent": 63,
       "pieces": {
-        "finished": 4,
+        "finished": 5,
         "building": 0,
         "review": 2,
-        "queued": 2
+        "queued": 1
       }
     }
   ],
@@ -155,23 +155,23 @@
     {
       "id": "core",
       "name": "Core (the new engine)",
-      "done": 11,
-      "total": 18,
-      "percent": 61
+      "done": 15,
+      "total": 19,
+      "percent": 79
     },
     {
       "id": "phone",
       "name": "Agent phone",
-      "done": 0,
+      "done": 1,
       "total": 2,
-      "percent": 0
+      "percent": 50
     },
     {
       "id": "telephony",
       "name": "Phone system (Asterisk)",
-      "done": 2,
+      "done": 5,
       "total": 5,
-      "percent": 40
+      "percent": 100
     },
     {
       "id": "data",
@@ -183,9 +183,9 @@
     {
       "id": "admin",
       "name": "Admin and reports",
-      "done": 1,
-      "total": 3,
-      "percent": 33
+      "done": 2,
+      "total": 4,
+      "percent": 50
     },
     {
       "id": "platform",
@@ -196,16 +196,100 @@
     }
   ],
   "counts": {
-    "building": 0,
-    "review": 5,
-    "finished_7d": 31
+    "building": 1,
+    "review": 4,
+    "finished_7d": 41
   },
   "events": [
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": null,
+      "text": "A piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "telephony",
+      "text": "A separate test copy of the new phone engine now runs on a test machine.",
+      "highlight": true
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "core",
+      "text": "Core: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "core",
+      "text": "Core: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "core",
+      "text": "Core: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "core",
+      "text": "Core: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "telephony",
+      "text": "Phone system: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "telephony",
+      "text": "Phone system: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "phone",
+      "text": "Phone: a piece of work finished",
+      "highlight": false
+    },
+    {
+      "at": "2026-12-01T11:00:00Z",
+      "kind": "finished",
+      "area": "admin",
+      "text": "The admin and reports services are built to act for one named person in the new Core, each request expiring within a minute, not a shared account.",
+      "highlight": true
+    },
+    {
+      "at": "2026-11-27T13:00:00Z",
+      "kind": "started",
+      "area": "admin",
+      "text": "Admin and reports: a piece of work was started",
+      "highlight": false
+    },
     {
       "at": "2026-11-26T17:00:00Z",
       "kind": "started",
       "area": null,
       "text": "A piece of work was started",
+      "highlight": false
+    },
+    {
+      "at": "2026-11-26T17:00:00Z",
+      "kind": "started",
+      "area": "core",
+      "text": "Core: a piece of work was started",
       "highlight": false
     },
     {
@@ -325,90 +409,6 @@
       "kind": "started",
       "area": "core",
       "text": "Core: a piece of work was started",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T12:00:00Z",
-      "kind": "finished",
-      "area": "core",
-      "text": "Core: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T12:00:00Z",
-      "kind": "finished",
-      "area": "platform",
-      "text": "Platform: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T11:00:00Z",
-      "kind": "started",
-      "area": "core",
-      "text": "Core: a piece of work was started",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": "data",
-      "text": "A first design for the Core's data model is drafted, built from day one to serve many companies side by side.",
-      "highlight": true
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": null,
-      "text": "A piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": null,
-      "text": "A piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": null,
-      "text": "A piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": null,
-      "text": "A piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": "platform",
-      "text": "Platform: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": "platform",
-      "text": "Platform: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": "platform",
-      "text": "Platform: a piece of work finished",
-      "highlight": false
-    },
-    {
-      "at": "2026-11-25T10:00:00Z",
-      "kind": "finished",
-      "area": "platform",
-      "text": "Platform: a piece of work finished",
       "highlight": false
     }
   ]
