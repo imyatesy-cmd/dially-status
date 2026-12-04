@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-03T13:00:00Z",
+  "generated": "2026-12-04T06:00:00Z",
   "overall": {
     "done": 45,
     "total": 51,
@@ -198,7 +198,7 @@
   "counts": {
     "building": 0,
     "review": 1,
-    "finished_7d": 15
+    "finished_7d": 14
   },
   "events": [
     {
